@@ -118,4 +118,3 @@ var init = function (window) {
     // here, export any references you need for tests //
     module.exports = init;
     }
-
